@@ -7,8 +7,8 @@ We present the first
 systematic database of IR enrichment and depletion patterns across 
 17686~prokaryotic genomes, quantifying biases as a function of arm and gap lengths. 
 Using k-mer-preserving genome randomization, we reveal phylum-specific IR 
-landscapes, global depletion of short palindromes, and enrichment of 8–12~bp 
-arm/3–5~bp gap IRs consistent with hairpin structures.
+landscapes, global depletion of short palindromes, and enrichment of 8–12 bp 
+arm/3–5 bp gap IRs consistent with hairpin structures.
 Principal 
 component analysis demonstrates that IR patterns largely mirror phylogeny, yet 
 striking exceptions highlight lineages with highly variable enrichment patterns.
