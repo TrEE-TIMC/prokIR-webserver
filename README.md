@@ -1,4 +1,25 @@
-# article_webv3 — Build & Deployment Guide
+# ProkIR — Build & Deployment Guide
+
+
+Inverted repeats (IRs) are genomic elements critical for DNA/RNA 
+secondary structures, genome stability, and regulation.
+We present the first
+systematic database of IR enrichment and depletion patterns across 
+17686~prokaryotic genomes, quantifying biases as a function of arm and gap lengths. 
+Using k-mer-preserving genome randomization, we reveal phylum-specific IR 
+landscapes, global depletion of short palindromes, and enrichment of 8–12~bp 
+arm/3–5~bp gap IRs consistent with hairpin structures.
+Principal 
+component analysis demonstrates that IR patterns largely mirror phylogeny, yet 
+striking exceptions highlight lineages with highly variable enrichment patterns.
+Case 
+studies uncover highly conserved IR motifs in Pseudomonas and distinct 
+signatures separating closely related Bacillus species.
+All results are 
+accessible through bulk download and interactive visualization via a web server. This resource enables large-scale 
+comparative studies of genome evolution and function via the lens of IR enrichment patterns.
+
+In this github repository, we provide the code of the webserver.
 
 ## Requirements
 
